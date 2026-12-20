@@ -1,5 +1,7 @@
 # GISDB MCP & Agent Plugin (`v0.4.4`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-gisdb-mcp-1797004b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-gisdb-mcp-1797004b)
+
 [![GISDB MCP server quality and maintenance on Glama](https://glama.ai/mcp/servers/mooshee/gisdb-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mooshee/gisdb-mcp)
 
 Browse county property records, save searches, and review available lead packages. Check purchased CSV files in your GISDB account inbox. Owner-name groups reflect recorded names and do not establish a person's identity or willingness to sell.
